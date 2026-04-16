@@ -1,0 +1,172 @@
+/* =====================
+   GLOBAL STYLES
+===================== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f7fc;
+    margin: 0;
+    padding: 0;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+.navbar {
+    background: #003366 !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* =====================
+   SIDEBAR
+===================== */
+.sidebar {
+    height: 100vh;
+    background: linear-gradient(180deg, #0d6efd, #003366);
+    color: white;
+    padding: 20px;
+}
+
+.sidebar h4 {
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* =====================
+   CARDS (DASHBOARD)
+===================== */
+.card {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* =====================
+   BUTTONS
+===================== */
+.btn-primary {
+    background: #0d6efd;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #084298;
+}
+
+.btn-danger {
+    border-radius: 8px;
+}
+
+.btn-success {
+    border-radius: 8px;
+}
+
+/* =====================
+   TASK LIST
+===================== */
+.list-group-item {
+    border-radius: 10px !important;
+    margin-bottom: 10px;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.list-group-item:hover {
+    background: #f1f1f1;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* =====================
+   PROGRESS BAR
+===================== */
+.progress {
+    height: 20px;
+    border-radius: 10px;
+}
+
+.progress-bar {
+    font-weight: bold;
+}
+
+/* =====================
+   INPUT FIELDS
+===================== */
+.form-control {
+    border-radius: 8px;
+    box-shadow: none;
+    transition: 0.2s;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13,110,253,0.3);
+}
+
+/* =====================
+   LOGIN PAGE
+===================== */
+.login-bg {
+    background: linear-gradient(to right, #4e73df, #1cc88a);
+    height: 100vh;
+}
+
+.login-card {
+    border-radius: 15px;
+    padding: 20px;
+}
+
+/* =====================
+   TABLE (TIMETABLE)
+===================== */
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table th {
+    background: #003366;
+    color: white;
+}
+
+.table td {
+    background: white;
+}
+
+/* =====================
+   ANIMATIONS
+===================== */
+.fade-in {
+    animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}

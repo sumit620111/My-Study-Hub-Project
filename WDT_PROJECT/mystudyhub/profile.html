@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile - MyStudyHub</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* BACKGROUND IMAGE */
+body{
+    background: url('profile/bg1.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', sans-serif;
+    position: relative;
+}
+
+/* DARK OVERLAY */
+body::before{
+    content: "";
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(0,0,0,0.6);
+    z-index:-1;
+}
+
+/* CARD STYLE */
+.profile-card{
+    background: rgba(255,255,255,0.9);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+/* HEADING */
+h3{
+    color: #003366;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container vh-100 d-flex justify-content-center align-items-center">
+
+<div class="profile-card text-center col-md-5">
+
+<h3>👤 Student Profile</h3>
+<hr>
+
+<p><strong>Name:</strong> Sumit Rajak</p>
+<p><strong>Enrollment:</strong> 92400119189</p>
+<p><strong>Course:</strong> B.Tech CSE-CS</p>
+<p><strong>Semester:</strong> IV</p>
+<p><strong>Department:</strong> Computer Science&Engineering</p>
+
+<a href="dashboard.html" class="btn btn-primary mt-3">⬅ Back to Dashboard</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

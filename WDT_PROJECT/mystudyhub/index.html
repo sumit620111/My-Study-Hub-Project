@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MyStudyHub</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* BACKGROUND IMAGE */
+body{
+    background: url('assets/bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', sans-serif;
+    position: relative;
+}
+
+/* DARK OVERLAY */
+body::before{
+    content:"";
+    position:fixed;
+    width:100%;
+    height:100%;
+    background: rgba(0,0,0,0.6);
+    z-index:-1;
+}
+
+/* HERO SECTION */
+.hero{
+    height: 90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+/* BUTTON */
+.btn-custom{
+    background:#0d6efd;
+    color:white;
+    border-radius:30px;
+    padding:10px 25px;
+}
+
+.btn-custom:hover{
+    background:#084298;
+}
+
+/* NAVBAR */
+.navbar{
+    background: rgba(0,0,0,0.7);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark">
+<div class="container">
+<span class="navbar-brand">📚 MyStudyHub</span>
+<a href="login.html" class="btn btn-success">Login</a>
+</div>
+</nav>
+
+<!-- HERO SECTION -->
+<div class="hero">
+
+<h1 class="display-4">Welcome to MyStudyHub 🎓</h1>
+<p class="lead">Organize your study, track progress, and achieve success</p>
+
+<a href="login.html" class="btn btn-custom mt-3">Get Started</a>
+
+</div>
+
+</body>
+</html>
